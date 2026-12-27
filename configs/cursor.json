@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "feedrail-facebook-groups-mcp": {
+      "command": "python3",
+      "args": [
+        "/absolute/path/to/feedrail-facebook-groups-mcp/mcp_server.py"
+      ]
+    }
+  }
+}
